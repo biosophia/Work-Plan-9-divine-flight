@@ -1,6 +1,8 @@
 # Work Plan 9 — Divine Flight
 
-Part of the **VARIPON / BFEA (Bio-inspired Formula-based Evolutionary Automaton)** project: aerodynamic flapping thrust, minimal/mean/impact lift, figure-8 hovering loci, and gait-to-flight unification via the nested **Divine Formula (`6.1a`)** and 3-axis **GimbalWing** linkages.
+> *From a single universal rotation, life’s voluntary motion emerges.*
+
+Part of the **VARIPON / BFEA (Bio-inspired Formula-based Emergent Automaton)** project: aerodynamic flapping thrust, minimal/mean/impact lift, figure-8 hovering loci, and gait-to-flight unification via the nested **Divine Formula (`6.1a`)** and 3-axis **GimbalWing** linkages.
 
 [✦ Open Holistic BFEA Cosmos & Interactive Formula Viewer](https://varipon.github.io/bfea-viewer/)
 

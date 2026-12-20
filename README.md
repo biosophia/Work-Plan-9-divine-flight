@@ -1,6 +1,6 @@
 # Work Plan 9 — Divine Flight
 
-> *From a single universal rotation, life’s voluntary motion emerges.*
+> *From a single universal rotation, life’s voluntary movement emerges.*
 
 Part of the **VARIPON / BFEA (Bio-inspired Formula-based Emergent Automaton)** project: aerodynamic flapping thrust, minimal/mean/impact lift, figure-8 hovering loci, and gait-to-flight unification via the nested **Divine Formula (`6.1a`)** and 3-axis **GimbalWing** linkages.
 

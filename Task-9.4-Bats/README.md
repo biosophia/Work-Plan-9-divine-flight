@@ -1,6 +1,6 @@
 # Task 9.4 : Bats — Thrust & Lift Modes
 
-[▶ Launch Interactive Node Viewer (9.4)](https://varipon.github.io/bfea-viewer/?model=9.4) · [✦ Open Holistic BFEA Cosmos](https://varipon.github.io/bfea-viewer/)
+[▶ Launch Interactive Node Viewer (9.4)](https://biosophia.org/?model=9.4) · [✦ Open Holistic BFEA Cosmos](https://biosophia.org/)
 
 ## Overview
 
@@ -19,4 +19,4 @@ Minimal 4-class architecture (`Formula`, `Arm`, `Shoulder`, `Body`; 5 armatures)
 ## License
 
 - Software / Python Scripts: **MIT License**
-- Generated Models & Documentation: **CC BY 3.0** (Copyright © Yutaka Sawai / VARIPON)
+- Generated Models & Documentation: **CC BY 3.0** (Copyright © Yutaka Sawai / Biosophia (https://biosophia.org))

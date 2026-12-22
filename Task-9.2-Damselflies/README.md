@@ -1,6 +1,6 @@
 # Task 9.2 : Damselflies — Thrust
 
-[▶ Launch Interactive Node Viewer (9.2)](https://varipon.github.io/bfea-viewer/?model=9.2) · [✦ Open Holistic BFEA Cosmos](https://varipon.github.io/bfea-viewer/)
+[▶ Launch Interactive Node Viewer (9.2)](https://biosophia.org/?model=9.2) · [✦ Open Holistic BFEA Cosmos](https://biosophia.org/)
 
 ## Overview
 
@@ -19,4 +19,4 @@ Minimal 3-class architecture (`Formula`, `Wing`, `Body`; 5 armatures, 4 parent l
 ## License
 
 - Software / Python Scripts: **MIT License**
-- Generated Models & Documentation: **CC BY 3.0** (Copyright © Yutaka Sawai / VARIPON)
+- Generated Models & Documentation: **CC BY 3.0** (Copyright © Yutaka Sawai / Biosophia (https://biosophia.org))

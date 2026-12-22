@@ -4,7 +4,7 @@
 
 # The MIT License (MIT)
 
-# Copyright (c) 2019 Yutaka Sawai (Varipon)
+# Copyright (c) 2019 Yutaka Sawai / Biosophia (https://biosophia.org)
 
 # Permission is hereby granted, free of charge, to any person obtaining a copy
 # of this software and associated documentation files (the "Software"), to deal

@@ -1,6 +1,6 @@
 # Task 9.1 : Dung Beetles Flight (Flight + Gait Unified)
 
-[▶ Launch Interactive Node Viewer (9.1)](https://varipon.github.io/bfea-viewer/?model=9.1) · [✦ Open Holistic BFEA Cosmos](https://varipon.github.io/bfea-viewer/)
+[▶ Launch Interactive Node Viewer (9.1)](https://biosophia.org/?model=9.1) · [✦ Open Holistic BFEA Cosmos](https://biosophia.org/)
 
 ## Overview
 
@@ -19,4 +19,4 @@ Integrated insect flight rig (`9.1.1`, 12 armatures) and unified gait/ball-rolli
 ## License
 
 - Software / Python Scripts: **MIT License**
-- Generated Models & Documentation: **CC BY 3.0** (Copyright © Yutaka Sawai / VARIPON)
+- Generated Models & Documentation: **CC BY 3.0** (Copyright © Yutaka Sawai / Biosophia (https://biosophia.org))
